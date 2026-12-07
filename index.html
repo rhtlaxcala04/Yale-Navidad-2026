@@ -154,7 +154,7 @@ border-left:8px solid var(--rojo);font-weight:600;box-shadow:0 20px 40px rgba(2,
         <img id="fa" alt=""><img id="fb" alt="">
         <div class="vacio" id="vacio" hidden></div>
         <div class="ctl">
-          <span id="cnt">1 / 90</span>
+          <span id="cnt">1 / 94</span>
           <button id="prev" type="button" aria-label="Foto anterior">&#8249;</button>
           <button id="pp" type="button" aria-label="Pausar álbum">&#10074;&#10074;</button>
           <button id="next" type="button" aria-label="Foto siguiente">&#8250;</button>
@@ -279,7 +279,7 @@ addEventListener('pointerdown',function f(e){if(e.target.closest('#bm'))return;r
 document.addEventListener('visibilitychange',()=>{sync();paint();});
 
 /* álbum de fotos: 40 imágenes, avance automático */
-const TOTAL=90,RUTA='fotos/',EXT='jpg';
+const TOTAL=94,RUTA='fotos/',EXT='jpg';
 /* EDITA AQUÍ los grupos de fotos: desde/hasta = número de foto (foto-01 = 1), titulo = texto que se muestra.
    Puedes agregar, quitar o cambiar grupos; las fotos sin grupo no muestran título. */
 const GRUPOS=[
@@ -288,7 +288,7 @@ const GRUPOS=[
  {desde:28, hasta:58,titulo:'La familia Yale...'},
  {desde:59, hasta:63,titulo:'Reconociendo el trabajo...'},
  {desde:64, hasta:72,titulo:'Yale siempre participando...'},
- {desde:73, hasta:90,titulo:'Cerrando el año juntos'}
+ {desde:73, hasta:94,titulo:'Cerrando el año juntos'}
 ];
 const urls=Array.from({length:TOTAL},(_,i)=>RUTA+'foto-'+String(i+1).padStart(2,'0')+'.'+EXT);
 const grupo=$('#grupo'),gt=$('#gt');let gAct='';
